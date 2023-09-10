@@ -10,9 +10,9 @@ Use this folder for the remainder of our setup unless otherwise dictated.
 
 ### OS-specific instructions
 
-* Mac OSX
-* Windows
-* *nixes
+* [Mac OSX](#mac-osx)
+* [Windows](#windows)
+* [*nixes](#nixes)
 
 ### Mac OSX
 
