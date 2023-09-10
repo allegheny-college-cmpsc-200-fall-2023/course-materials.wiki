@@ -20,6 +20,8 @@ Some tools that we need may already be installed by `brew`. If they are, your in
 
 #### `picoprobe`
 
+`picoprobe` is the SDK (software development kit) which gives us Pico platform-specific macros, functionality, and commands.
+
 * `clone` the `picoprobe` repository using the following command:
 
 ```bash
@@ -32,17 +34,21 @@ git clone -b master --recurse-submodules
 export PICO_SDK_PATH="PATH_TO_VSARM/VSARM/pico-sdk"
 ```
 
-
-
 #### `ARM` cross-compiler
 
+The target architecture we're compiling for is `ARM` (Advanced RISC Machine). Your PC is likely _not_ `ARM` architecture. To write programs on a non-`ARM` PC for use with `ARM` systems, we need to install a version of the `C` compiler that achieves this:
 
+```bash
+brew install --cask gcc-arm-embedded
+```
 
-#### `C` tools
+#### `CMake`
 
-##### `picoprobe`
+`CMake` automates building and testing of `C` language family programs; it is not a build system itself, but generates build files for other systems based on configuration file makeup.
 
-
+```bash
+brew install cmake
+```
 
 ### Windows
 
