@@ -50,6 +50,13 @@ brew install --cask gcc-arm-embedded
 brew install cmake
 ```
 
+#### IDE configuration
+
+To use the tooling we're setting up, we need to modify `VSCode` configuration.
+
+* if you have not downloaded and installed `VSCode`, [install `VSCode`](https://code.visualstudio.com/download)
+* in the `Extensions` menu, install `CMake Tools` (the version authored by Microsoft)
+
 ### Windows
 
 ### *nixes
