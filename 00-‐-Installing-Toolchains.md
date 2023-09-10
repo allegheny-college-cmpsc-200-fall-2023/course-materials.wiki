@@ -6,6 +6,8 @@ To isolate the impact of downloading tools which may replace others central to t
 
 * in a memorable, accessible location, make a folder called `VSARM`
 
+Use this folder for the remainder of our setup unless otherwise dictated.
+
 ### OS-specific instructions
 
 * Mac OSX
@@ -15,6 +17,14 @@ To isolate the impact of downloading tools which may replace others central to t
 ### Mac OSX
 
 Some tools that we need may already be installed by `brew`. If they are, your installation will update rather than reinstall.
+
+#### `picoprobe`
+
+* `clone` the `picoprobe` repository using the following command:
+
+```bash
+git clone -b master --recurse-submodules
+```
 
 #### `C` tools
 
