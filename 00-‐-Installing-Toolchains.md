@@ -26,6 +26,12 @@ Some tools that we need may already be installed by `brew`. If they are, your in
 git clone -b master --recurse-submodules
 ```
 
+* edit your
+
+#### `ARM` cross-compiler
+
+
+
 #### `C` tools
 
 ##### `picoprobe`
