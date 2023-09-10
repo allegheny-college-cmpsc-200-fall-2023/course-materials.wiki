@@ -26,7 +26,13 @@ Some tools that we need may already be installed by `brew`. If they are, your in
 git clone -b master --recurse-submodules
 ```
 
-* edit your
+* edit your terminal profile file (likely `~/.zshrc`) to include the following line (replacing `PATH_TO_VSARM` with the path to where you made the `VSARM` folder):
+
+```bash
+export PICO_SDK_PATH="PATH_TO_VSARM/VSARM/pico-sdk"
+```
+
+
 
 #### `ARM` cross-compiler
 
