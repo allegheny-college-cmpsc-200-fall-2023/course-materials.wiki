@@ -93,7 +93,7 @@ By default, your VSCode installation either launches a `cmd` window or `git Bash
 
 In the above example, the terminal is called `CMPSC 200` to keep it separate. You can choose to name it whatever you'd like, as long as you recall that we need to locate and use this terminal to do much of our work.
 
-####### Using `MSYS2` terminal
+###### Using `MSYS2` terminal
 
 Most of the work we're going to do needs to be done using the `CMPSC 200` terminal. You can access the terminal by clicking the `+` icon next to your current terminal's name. The previous step created an entry for `CMPSC 200`. To open the correct terminal, locate the `CMPSC 200` entry in the list.
 
