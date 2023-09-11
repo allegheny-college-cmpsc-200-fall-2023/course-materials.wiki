@@ -109,7 +109,7 @@ pacman- S mingw-w64-cmake
 
 #### Edit your system's `PATH` variable
 
-To propagate all of our changes to 
+To propagate all of our changes to the operating system, we need to add
 
 ### *nixes
 
