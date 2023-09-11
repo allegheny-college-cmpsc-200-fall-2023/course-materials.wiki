@@ -103,9 +103,9 @@ The `MSYS2` build system features a *nix-like package manager called `pacman`. T
 
 Run the following `pacman` installs to download the toolchain and our dependencies:
 ```bash
-pacman -Syu
-pacman -S mingw-w64-arm-none-eabi-gcc
-pacman- S mingw-w64-cmake
+pacman -Syu 
+pacman -S mingw-w64-x86_64-arm-none-eabi-toolchain mingw-w64-x86_64-cmake mingw-w64-x86_64-toolchain git make \
+libtool pkg-config autoconf automake texinfo mingw-w64-x86_64-libusb
 ```
 
 ##### Edit your system's `PATH` variable
@@ -124,7 +124,6 @@ To propagate all of our changes to the operating system, we need to add the `MSY
 * in the listing of `Path` locations, add entries corresponding to the following binaries
 
 ![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/5fd3533b-f22c-4d3f-ae2f-572a43b2fc92)
-
 
 #### *nixes
 
