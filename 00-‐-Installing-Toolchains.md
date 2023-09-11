@@ -16,6 +16,8 @@ Use this folder for the remainder of our setup unless otherwise dictated.
 
 ### Mac OSX
 
+> All of the installation commands listed below assume that your terminal session is `cd`'d to your `VSARM` folder.
+
 Some tools that we need may already be installed by `brew`. If they are, your installation will update rather than reinstall.
 
 #### Pico SDK
@@ -52,6 +54,17 @@ brew install cmake
 ```
 
 ### Windows
+
+> All of the installation commands listed below assume that your terminal session is `cd`'d to your `VSARM` folder.
+
+Using the `MSYS2` build platform simplifies a lot of what we need to do to install correct tooling. It looks _a lot like `git Bash`_, but offers us much more flexibility in downloading required packages.
+
+#### `MSYS2`
+
+* install `MSYS2` to your `VSARM` folder by downloading the installer [located here](https://www.msys2.org/#installation)
+* when prompted for a directory into which to install `MSYS2`, navigate to and select your `VSARM` folder path
+
+#### Edit your system's `PATH` variable
 
 ### *nixes
 
