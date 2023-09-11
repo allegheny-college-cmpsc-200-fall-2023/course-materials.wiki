@@ -18,21 +18,22 @@ Use this folder for the remainder of our setup unless otherwise dictated.
 
 Some tools that we need may already be installed by `brew`. If they are, your installation will update rather than reinstall.
 
-#### `picoprobe`
+#### Pico SDK
 
-`picoprobe` is the SDK (software development kit) which gives us Pico platform-specific macros, functionality, and commands.
+We first need the Pico SDK (software development kit), package which gives us Pico platform-specific macros, functionality, and commands.
 
-* `clone` the `picoprobe` repository using the following command:
-
+* `clone` the SDK repository using the following command:
 ```bash
-git clone -b master --recurse-submodules
+git clone -b master --recurse-submodules https://github.com/raspberrypi/pico-sdk.git
 ```
 
 * edit your terminal profile file (likely `~/.zshrc`) to include the following line (replacing `PATH_TO_VSARM` with the path to where you made the `VSARM` folder):
-
 ```bash
 export PICO_SDK_PATH="PATH_TO_VSARM/VSARM/pico-sdk"
 ```
+* reload the your profile file by typing `source ~/.zshrc`
+* to test if the value is set correctly, type `echo $PICO_SDK`
+  * if set correctly, you should see the correct path to your SDK installation
 
 #### `ARM` cross-compiler
 
