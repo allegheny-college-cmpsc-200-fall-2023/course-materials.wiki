@@ -76,18 +76,33 @@ Using the `MSYS2` build platform simplifies a lot of what we need to do to insta
 
 By default, your VSCode installation either launches a `cmd` window or `git Bash` window. We want _neither_ of these. To set up a new terminal type in `VSCode`:
 
+* open the `VSCode` command palette by pressing `CTRL` + `SHIFT` + `P`
+* type `settings JSON` to search for the option `Preferences: Open User Settings (JSON)`; click this option
+* locate the setting labeled `terminal.integrated.profiles.windows` and add the following entry to the `JSON`:
+```json
+        "msys": {
+            "path": "C:\\WINDOWS\\system32\\cmd.exe",
+            "icon": "terminal-bash",
+            "args": [
+                "/c",
+                "c:\\VSARM\\msys\\msys2_shell.cmd -defterm -here -no-start -mingw64"
+            ]
+        },
+```
+
 ##### `MSYS2` packages
 
-The `MSYS2` build system features a *nix-like package manager called `pacman`. This makes installing dependencies much easier than the alternative approaches.
+The `MSYS2` build system features a *nix-like package manager called `pacman`. This makes installing dependencies much easier than several alternative approaches.
 
 Run the following `pacman` installs to download the toolchain and our dependencies:
 ```bash
 pacman -S mingw-w64-arm-none-eabi-gcc
-pacman -S mingw-w64-clang-x86_64-arm-none-eabi-gdb
 pacman- S mingw-w64-cmake
 ```
 
 #### Edit your system's `PATH` variable
+
+To propagate all of our changes to 
 
 ### *nixes
 
