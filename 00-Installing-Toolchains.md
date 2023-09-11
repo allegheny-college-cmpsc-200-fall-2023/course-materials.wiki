@@ -103,6 +103,7 @@ The `MSYS2` build system features a *nix-like package manager called `pacman`. T
 
 Run the following `pacman` installs to download the toolchain and our dependencies:
 ```bash
+pacman -Syu
 pacman -S mingw-w64-arm-none-eabi-gcc
 pacman- S mingw-w64-cmake
 ```
