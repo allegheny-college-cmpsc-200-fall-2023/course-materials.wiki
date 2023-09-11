@@ -64,6 +64,21 @@ Using the `MSYS2` build platform simplifies a lot of what we need to do to insta
 * install `MSYS2` to your `VSARM` folder by downloading the installer [located here](https://www.msys2.org/#installation)
 * when prompted for a directory into which to install `MSYS2`, navigate to and select your `VSARM` folder path
 
+##### Create an `MSYS2` terminal session in `VSCode`
+
+By default, your VSCode installation either launches a `cmd` window or `git Bash` window. We want _neither_ of these. To set up a new terminal type in `VSCode`:
+
+##### `MSYS2` packages
+
+The `MSYS2` build system features a *nix-like package manager called `pacman`. This makes installing dependencies much easier than the alternative approaches.
+
+Run the following `pacman` installs to download the toolchain and our dependencies:
+```bash
+pacman -S mingw-w64-arm-none-eabi-gcc
+pacman -S mingw-w64-clang-x86_64-arm-none-eabi-gdb
+pacman- S mingw-w64-cmake
+```
+
 #### Edit your system's `PATH` variable
 
 ### *nixes
