@@ -27,7 +27,7 @@ export PICO_SDK_PATH="PATH_TO_VSARM/VSARM/pico-sdk"
 |:----------------|:-------------------|
 |MacOS            |`~/.zshrc`          |
 |Windows          |`~/.bashrc`         |
-|Unix             |`~/.bashrc, ~/.bash_profile, or ~/.profile |
+|Unix             |`~/.bashrc`, `~/.bash_profile`, or `~/.profile` |
 
 * reload the your profile file by _sourcing_ it: `source ~/.YOUR_PROFILE_FILE`
 * to test if the value is set correctly, type `echo $PICO_SDK`
