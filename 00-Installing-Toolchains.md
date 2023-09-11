@@ -116,9 +116,13 @@ To propagate all of our changes to the operating system, we need to add the `MSY
 
 ![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/fd6a7fed-d188-47de-9bff-7d716ff566df)
 * choose `Edit environment variables for your account`
-* select `Path`
+* select `Path` and click `Edit`
 
 ![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/82aadeee-5938-4b97-8b70-3b5d3a8bdc9d)
+
+* in the listing of `Path` locations, add entries corresponding to the following binaries
+
+![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/5fd3533b-f22c-4d3f-ae2f-572a43b2fc92)
 
 
 #### *nixes
