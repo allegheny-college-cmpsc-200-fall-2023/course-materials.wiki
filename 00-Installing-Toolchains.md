@@ -61,6 +61,19 @@ brew install --cask gcc-arm-embedded
 brew install cmake
 ```
 
+##### Building `OpenOCD`
+
+`OpenOCD` is an on-chip debugger, meaning that it can examine the contents of registers and stored and volatile memory in assemblies, `C` and other code. We need to _build_ this tool for your _host_ architecture (i.e. your computer).
+
+* install dependencies
+```bash
+brew install libtool automake libusb wget pkg-config gcc texinfo
+```
+* `cd` to your `VSARM` folder and `clone` the `OpenOCD` repository:
+```bash
+git clone https://github.com/raspberrypi/openocd.git --branch rp2040 --depth=1
+```
+
 #### Windows
 
 > All of the installation commands listed below assume that your terminal session is `cd`'d to your `VSARM` folder.
@@ -107,6 +120,10 @@ pacman -Syu
 pacman -S mingw-w64-x86_64-arm-none-eabi-toolchain mingw-w64-x86_64-cmake mingw-w64-x86_64-toolchain git make \
 libtool pkg-config autoconf automake texinfo mingw-w64-x86_64-libusb
 ```
+
+##### Building OpenOCD
+
+In the root of your `VSARM` folder,
 
 ##### Edit your system's `PATH` variable
 
