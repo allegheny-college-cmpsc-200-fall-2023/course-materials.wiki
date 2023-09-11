@@ -39,7 +39,7 @@ export PICO_SDK_PATH="PATH_TO_VSARM/VSARM/pico-sdk"
 * [Windows](#windows)
 * [*nixes](#nixes)
 
-### Mac OSX
+#### Mac OSX
 
 > All of the installation commands listed below assume that your terminal session is `cd`'d to your `VSARM` folder.
 
@@ -53,7 +53,7 @@ The target architecture we're compiling for is `ARM` (Advanced RISC Machine). Yo
 brew install --cask gcc-arm-embedded
 ```
 
-#### `CMake`
+##### `CMake`
 
 `CMake` automates building and testing of `C` language family programs; it is not a build system itself, but generates build files for other systems based on configuration file makeup.
 
@@ -61,13 +61,13 @@ brew install --cask gcc-arm-embedded
 brew install cmake
 ```
 
-### Windows
+#### Windows
 
 > All of the installation commands listed below assume that your terminal session is `cd`'d to your `VSARM` folder.
 
 Using the `MSYS2` build platform simplifies a lot of what we need to do to install correct tooling. It looks _a lot like `git Bash`_, but offers us much more flexibility in downloading required packages.
 
-#### `MSYS2`
+##### `MSYS2`
 
 * install `MSYS2` to your `VSARM` folder by downloading the installer [located here](https://www.msys2.org/#installation)
 * when prompted for a directory into which to install `MSYS2`, navigate to and select your `VSARM` folder path
@@ -93,7 +93,7 @@ By default, your VSCode installation either launches a `cmd` window or `git Bash
 
 In the above example, the terminal is called `CMPSC 200` to keep it separate. You can choose to name it whatever you'd like, as long as you recall that we need to locate and use this terminal to do much of our work.
 
-###### Using `MSYS2` terminal
+####### Using `MSYS2` terminal
 
 Most of the work we're going to do needs to be done using the `CMPSC 200` terminal. You can access the terminal by clicking the `+` icon next to your current terminal's name. The previous step created an entry for `CMPSC 200`. To open the correct terminal, locate the `CMPSC 200` entry in the list.
 
@@ -107,11 +107,11 @@ pacman -S mingw-w64-arm-none-eabi-gcc
 pacman- S mingw-w64-cmake
 ```
 
-#### Edit your system's `PATH` variable
+##### Edit your system's `PATH` variable
 
 To propagate all of our changes to the operating system, we need to add
 
-### *nixes
+#### *nixes
 
 ### Additional common configuration
 
