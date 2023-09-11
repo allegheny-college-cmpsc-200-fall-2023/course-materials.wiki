@@ -97,8 +97,6 @@ In the above example, the terminal is called `CMPSC 200` to keep it separate. Yo
 
 Most of the work we're going to do needs to be done using the `CMPSC 200` terminal. You can access the terminal by clicking the `+` icon next to your current terminal's name. The previous step created an entry for `CMPSC 200`. To open the correct terminal, locate the `CMPSC 200` entry in the list.
 
-![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/2b8bd954-01f6-44aa-af48-b9276e0273ca)
-
 ##### `MSYS2` packages
 
 The `MSYS2` build system features a *nix-like package manager called `pacman`. This makes installing dependencies much easier than several alternative approaches.
