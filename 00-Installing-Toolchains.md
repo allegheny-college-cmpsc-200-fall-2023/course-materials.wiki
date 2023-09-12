@@ -49,7 +49,7 @@ Some tools that we need may already be installed by `brew`. If they are, your in
 
 #### `ARM` cross-compiler
 
-The target architecture we're compiling for is `ARM` (Advanced RISC Machine). Your PC is likely _not_ `ARM` architecture. To write programs on a non-`ARM` PC for use with `ARM` systems, we need to install a version of the `C` compiler that achieves this:
+The target architecture we're compiling for is the ARM (Advanced RISC Machine) architecture. Your PC is likely _not_ `ARM` architecture. To write programs on a non-`ARM` PC for use with `ARM` systems, we need to install a version of the `C` compiler that achieves this:
 
 ```bash
 brew install --cask gcc-arm-embedded
@@ -126,7 +126,9 @@ Most of the work we're going to do needs to be done using the `CMPSC 200` termin
 
 ##### `MSYS2` packages
 
-The `MSYS2` build system features a *nix-like package manager called `pacman`. This makes installing dependencies much easier than several alternative approaches.
+The `MSYS2` build system features a *nix-like package manager called `pacman`. This makes installing dependencies much easier than several alternative approaches. 
+
+These commands will also install the `ARM` cross-compiler, `mingw` `C`-language components and other tools required for building our projects and necessary infrastructure.
 
 Run the following `pacman` installs to download the toolchain and our dependencies:
 ```bash
@@ -174,6 +176,15 @@ To propagate all of our changes to the operating system, we need to add the `MSY
 ![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/5fd3533b-f22c-4d3f-ae2f-572a43b2fc92)
 
 #### *nixes
+
+This section assumes an Ubuntu or Debian host system.
+
+##### `ARM` cross-compiler
+
+The target architecture we're compiling for is the ARM (Advanced RISC Machine) architecture. Your PC is likely not ARM architecture. To write programs on a non-ARM PC for use with ARM systems, we need to install a version of the C compiler that achieves this:
+```bash
+sudo apt install gcc-arm-none-eabi
+```
 
 ### Additional common configuration
 
