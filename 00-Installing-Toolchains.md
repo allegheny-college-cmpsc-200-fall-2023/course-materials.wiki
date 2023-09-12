@@ -47,7 +47,7 @@ export PICO_SDK_PATH="PATH_TO_VSARM/VSARM/pico-sdk"
 
 Some tools that we need may already be installed by `brew`. If they are, your installation will update rather than reinstall.
 
-#### `ARM` cross-compiler
+##### `ARM` cross-compiler
 
 The target architecture we're compiling for is the ARM (Advanced RISC Machine) architecture. Your PC is likely _not_ `ARM` architecture. To write programs on a non-`ARM` PC for use with `ARM` systems, we need to install a version of the `C` compiler that achieves this:
 
