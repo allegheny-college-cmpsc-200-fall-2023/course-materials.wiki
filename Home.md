@@ -1,3 +1,4 @@
 # Table of Contents
 
-* [
+* [Installing your "toolchain"](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/wiki/00-Installing-Toolchains)
+* [Configuring the hardware](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/wiki/01-Configuring-Hardware)
