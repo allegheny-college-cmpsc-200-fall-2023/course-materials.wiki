@@ -186,6 +186,13 @@ The target architecture we're compiling for is the ARM (Advanced RISC Machine) a
 sudo apt install gcc-arm-none-eabi
 ```
 
+##### `cmake`
+
+`CMake` automates building and testing of `C` language family programs; it is not a build system itself, but generates build files for other systems based on configuration file makeup.
+```bash
+sudo snap install cmake --classic
+```
+
 ### Additional common configuration
 
 #### IDE configuration
