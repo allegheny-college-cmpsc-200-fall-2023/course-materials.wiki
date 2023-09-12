@@ -83,6 +83,10 @@ export PATH="/usr/local/opt/texinfo/bin:$PATH"
 ./configure --disable-werror
 make -j4
 ```
+To test your installation, from the `openocd` folder, run:
+```bash
+src/openocd
+```
 
 #### Windows
 
@@ -133,7 +137,24 @@ libtool pkg-config autoconf automake texinfo mingw-w64-x86_64-libusb
 
 ##### Building OpenOCD
 
-In the root of your `VSARM` folder,
+`OpenOCD` is an on-chip debugger, meaning that it can examine the contents of registers and stored and volatile memory in assemblies, `C` and other code. We need to _build_ this tool for your _host_ architecture (i.e. your computer).
+
+* `cd` to your `VSARM` folder and `clone` the `OpenOCD` repository:
+```bash
+git clone https://github.com/raspberrypi/openocd.git --branch rp2040 --depth=1
+```
+```
+The following sequence will build the `OpenOCD` from source for your system. Execute these in order.
+```bash
+cd openocd
+./bootstrap
+./configure --disable-werror
+make -j4
+```
+To test your installation, from the `openocd` folder, run:
+```bash
+src/openocd
+```
 
 ##### Edit your system's `PATH` variable
 
