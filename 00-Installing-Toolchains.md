@@ -145,7 +145,6 @@ libtool pkg-config autoconf automake texinfo mingw-w64-x86_64-libusb
 ```bash
 git clone https://github.com/raspberrypi/openocd.git --branch rp2040 --depth=1
 ```
-```
 The following sequence will build the `OpenOCD` from source for your system. Execute these in order.
 ```bash
 cd openocd
@@ -191,6 +190,25 @@ sudo apt install gcc-arm-none-eabi
 `CMake` automates building and testing of `C` language family programs; it is not a build system itself, but generates build files for other systems based on configuration file makeup.
 ```bash
 sudo snap install cmake --classic
+```
+
+##### Building `OpenOCD`
+`OpenOCD` is an on-chip debugger, meaning that it can examine the contents of registers and stored and volatile memory in assemblies, `C` and other code. We need to _build_ this tool for your _host_ architecture (i.e. your computer).
+
+* install dependencies
+```bash
+sudo apt install automake autoconf build-essential texinfo libtool libftdi-dev libusb-1.0-0-dev
+```
+* `cd` to your `VSARM` folder and `clone` the `OpenOCD` repository:
+```bash
+git clone https://github.com/raspberrypi/openocd.git --branch rp2040 --depth=1
+```
+The following sequence will build the `OpenOCD` from source for your system. Execute these in order.
+```bash
+cd openocd
+./bootstrap
+./configure
+make -j4
 ```
 
 ### Additional common configuration
