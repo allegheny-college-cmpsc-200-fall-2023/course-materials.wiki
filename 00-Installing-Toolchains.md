@@ -189,3 +189,26 @@ To use the tooling we're setting up, we need to modify `VSCode` configuration.
 * `CMake Tools` (the version authored by Microsoft)
 * `Cortex-Debug` (authored by user `marus25`)
 * `Serial Monitor` (authored by Microsoft)
+
+##### `Settings.json`
+
+Replace the paths below with the appropriate paths to your various toolchain installs. Some of this configuration is OS-specific. They may be placed at the bottom of the file.
+```json
+    "cmake.additionalCompilerSearchDirs": [
+        ""
+    ],
+    "cmake.cmakePath": "",
+    "cortex-debug.openocdPath": "",
+    "cortex-debug.gdbPath": "",
+```
+To find the appropriate paths, it may be helpful to use the `which` command to discover the locations of tools.
+
+###### Windows note
+
+Windows users will need to add a couple more paths to the above.
+```json
+    "mingw64.root": "",
+    "msys2.root": "",
+```
+
+
