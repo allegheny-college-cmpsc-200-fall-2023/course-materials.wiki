@@ -6,3 +6,4 @@
 
 To run the test, click the ![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/b4b04cc3-c152-4281-b6b1-c05a5ca4f201) button at the top of the `Debug` window.
 
+This will run the program through `CMake`, a build system tool you installed during your system configuration _and_ should send the open program to the `picoprobe`, and _then_ the host Raspberry Pi Pico W device.
