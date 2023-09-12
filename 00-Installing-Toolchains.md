@@ -75,6 +75,14 @@ brew install libtool automake libusb wget pkg-config gcc texinfo
 ```bash
 git clone https://github.com/raspberrypi/openocd.git --branch rp2040 --depth=1
 ```
+The following sequence will build the `OpenOCD` from source for your system. Execute these in order.
+```bash
+cd openocd
+export PATH="/usr/local/opt/texinfo/bin:$PATH"
+./bootstrap
+./configure --disable-werror
+make -j4
+```
 
 #### Windows
 
