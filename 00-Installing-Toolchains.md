@@ -201,7 +201,14 @@ Replace the paths below with the appropriate paths to your various toolchain ins
     "cortex-debug.openocdPath": "",
     "cortex-debug.gdbPath": "",
 ```
-To find the appropriate paths, it may be helpful to use the `which` command to discover the locations of tools.
+To find the appropriate paths, it may be helpful to use the `which` command to discover the locations of tools. Here is a table of the tools that the above settings reference:
+
+|Setting |Type of value |
+|:-------|:-------------|
+|`cmake.additionalCompilerSearchDirs` | Path to folder holdings `gcc` binary |
+|`cmake.cmakePath` | Path to `cmake` executable |
+|`cortex-debug.openocdPath`| Path to compiled `OpenOCD` binary |
+|`cortex-debug.gdbPath`| Path to `gdb` or `gdb-multiarch` (`gdb-multiarch` preferred) |
 
 ###### Windows note
 
@@ -210,5 +217,12 @@ Windows users will need to add a couple more paths to the above.
     "mingw64.root": "",
     "msys2.root": "",
 ```
+In addition, Windows users should note that any of the paths revealed in the `MSYS2` terminal are _partial paths_. To get the full path of a tool installed in `MSYS2`, append the path to your `MSYS2` install. For example, the instructor paths look like:
+```bash
+C:\\VSARM\\msys\\mingw64\\
+```
+The above two settings are _folder paths only_ and do not reference specific executables. For either, you're looking for:
+* `mingw64.root`:`FOLDER_PATH_TO_MINGW64`
+* `msys.root`:`FOLDER_PATH_TO_MSYS2_INSTALL
 
 
