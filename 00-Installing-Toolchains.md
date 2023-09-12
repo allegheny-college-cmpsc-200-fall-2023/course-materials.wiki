@@ -223,6 +223,6 @@ C:\\VSARM\\msys\\mingw64\\
 ```
 The above two settings are _folder paths only_ and do not reference specific executables. For either, you're looking for:
 * `mingw64.root`:`FOLDER_PATH_TO_MINGW64`
-* `msys.root`:`FOLDER_PATH_TO_MSYS2_INSTALL
+* `msys.root`:`FOLDER_PATH_TO_MSYS2_INSTALL`
 
 
