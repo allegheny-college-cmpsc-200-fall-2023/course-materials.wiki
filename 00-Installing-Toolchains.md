@@ -88,6 +88,11 @@ To test your installation, from the `openocd` folder, run:
 src/openocd
 ```
 
+Finally, create an environment variable pointing to your `OpenOCD` path by editing the profile file you used above to contain the line:
+```bash
+export OPENOCD_PATH=YOUR_PATH_TO_OPEN_OCD
+```
+
 #### Windows
 
 > All of the installation commands listed below assume that your terminal session is `cd`'d to your `VSARM` folder.
@@ -156,6 +161,8 @@ To test your installation, from the `openocd` folder, run:
 ```bash
 src/openocd.exe
 ```
+Finally, create an environment variable pointing to your `OpenOCD` path by editing the profile file you used above to contain the line:
+export OPENOCD_PATH=YOUR_PATH_TO_OPEN_OCD
 
 ##### Edit your system's `PATH` variable
 
@@ -210,6 +217,11 @@ cd openocd
 ./configure
 make -j4
 sudo make install
+```
+
+Finally, create an environment variable pointing to your `OpenOCD` path by editing the profile file you used above to contain the line:
+```bash
+export OPENOCD_PATH=YOUR_PATH_TO_OPEN_OCD
 ```
 
 ### Additional common configuration
