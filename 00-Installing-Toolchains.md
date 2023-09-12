@@ -153,7 +153,7 @@ make -j4
 ```
 To test your installation, from the `openocd` folder, run:
 ```bash
-src/openocd
+src/openocd.exe
 ```
 
 ##### Edit your system's `PATH` variable
@@ -182,4 +182,10 @@ To propagate all of our changes to the operating system, we need to add the `MSY
 To use the tooling we're setting up, we need to modify `VSCode` configuration.
 
 * if you have not downloaded and installed `VSCode`, [install `VSCode`](https://code.visualstudio.com/download)
-* in the `Extensions` menu, install `CMake Tools` (the version authored by Microsoft)
+
+##### Extensions
+
+* in the `Extensions` menu, install the following tools:
+* `CMake Tools` (the version authored by Microsoft)
+* `Cortex-Debug` (authored by user `marus25`)
+* `Serial Monitor` (authored by Microsoft)
