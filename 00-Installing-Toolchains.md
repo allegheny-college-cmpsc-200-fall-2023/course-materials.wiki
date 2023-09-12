@@ -197,7 +197,7 @@ sudo snap install cmake --classic
 
 * install dependencies
 ```bash
-sudo apt install automake autoconf build-essential texinfo libtool libftdi-dev libusb-1.0-0-dev
+sudo apt install automake autoconf build-essential texinfo libtool libftdi-dev libusb-1.0-0-dev pkg-config
 ```
 * `cd` to your `VSARM` folder and `clone` the `OpenOCD` repository:
 ```bash
@@ -209,6 +209,7 @@ cd openocd
 ./bootstrap
 ./configure
 make -j4
+sudo make install
 ```
 
 ### Additional common configuration
