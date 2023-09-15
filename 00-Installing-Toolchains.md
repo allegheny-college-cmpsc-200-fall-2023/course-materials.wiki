@@ -262,6 +262,10 @@ which arm-none-eabi-gcc
 |`cortex-debug.openocdPath`| Path to compiled `OpenOCD` binary |
 |`cortex-debug.gdbPath`| Path to `gdb` or `gdb-multiarch` (`gdb-multiarch` preferred) |
 
+###### Mac `M1`/`M2` note
+
+Instead of using `gdb`, you will need to use `lldb`. For the `cortex-debug.gdbPath`, use the output of `which lldb` as your value.
+
 ###### Windows note
 
 Windows users will need to add a couple more paths to the above.
