@@ -188,7 +188,7 @@ Similar to adding locations to your `PATH` variable, you may need to create two 
 * open `Control Panel`
 * search in the search bar at the upper right for "environment" (as pictured)
 
-![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/fd6a7fed-d188-47de-9bff-7d716ff566df)
+![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/82aadeee-5938-4b97-8b70-3b5d3a8bdc9d)
 
 At this window:
 
