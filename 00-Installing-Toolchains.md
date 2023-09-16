@@ -185,7 +185,15 @@ To propagate all of our changes to the operating system, we need to add the `MSY
 
 Similar to adding locations to your `PATH` variable, you may need to create two _new_ environment variables to house `PICO_SDK_PATH` and `OPENOCD_PATH`. Without disclosing the whole reason for why this has to happen, suffice it to say that by installing a terminal that _simulates_ a *nix command line we're really creating a parallel universe somewhat ignorant of our actual system.
 
-At the same location as above, 
+* open `Control Panel`
+* search in the search bar at the upper right for "environment" (as pictured)
+
+![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/fd6a7fed-d188-47de-9bff-7d716ff566df)
+
+At this window:
+
+* click `New` and create an environment variable titled `PICO_SDK_PATH` which points to the location of your `pico-sdk` set above
+* click `New` again and create an environment variable titled `OPENOCD_PATH` which points to the location of your `openocd` install
 
 #### *nixes
 
