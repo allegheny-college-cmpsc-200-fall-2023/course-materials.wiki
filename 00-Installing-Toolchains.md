@@ -280,7 +280,7 @@ which arm-none-eabi-gcc
 
 We've been able to do something some folks claim impossible. Instead of using `lldb`, we need to build another library from source. If you have an `M1` or `M2` mac, see the following `gist`:
 
-* (Apple M1 ARM GDB Build from Source with Python Support)[https://gist.github.com/m0sys/711d0ec5e52102c6ba44451caf38bd38]
+* [Apple M1 ARM GDB Build from Source with Python Support](https://gist.github.com/m0sys/711d0ec5e52102c6ba44451caf38bd38)
 
 To use this script:
 
