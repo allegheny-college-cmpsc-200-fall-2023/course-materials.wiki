@@ -278,7 +278,20 @@ which arm-none-eabi-gcc
 
 ###### Mac `M1`/`M2` note
 
-Instead of using `gdb`, you will need to use `lldb`. For the `cortex-debug.gdbPath`, use the output of `which lldb` as your value.
+We've been able to do something some folks claim impossible. Instead of using `lldb`, we need to build another library from source. If you have an `M1` or `M2` mac, see the following `gist`:
+
+* (Apple M1 ARM GDB Build from Source with Python Support)[https://gist.github.com/m0sys/711d0ec5e52102c6ba44451caf38bd38]
+
+To use this script:
+
+* make a `gdb` folder in your `VSARM` folder
+* copy and paste the script into a new file called `build.sh`
+* run the file from your terminal by typing `build build.sh`
+* follow the instructions in the comments at the top of the `build.sh` script file
+
+Anywhere that you need to supply a value for `gdb`, use the path to the `gdb` folder inside the 
+
+For most users, the above script will work. However, there are some cases where we need to add an extra flag to the list of flags in the script. For users encountering a failing build due to a "prototype" error, add the `-Wno-strict-prototypes` flag to the list included in the comment at the top of the build script.
 
 ###### Windows note
 
