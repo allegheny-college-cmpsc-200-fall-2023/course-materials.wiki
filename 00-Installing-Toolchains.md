@@ -181,6 +181,12 @@ To propagate all of our changes to the operating system, we need to add the `MSY
 
 ![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/5fd3533b-f22c-4d3f-ae2f-572a43b2fc92)
 
+##### Additional Windows environment variables
+
+Similar to adding locations to your `PATH` variable, you may need to create two _new_ environment variables to house `PICO_SDK_PATH` and `OPENOCD_PATH`. Without disclosing the whole reason for why this has to happen, suffice it to say that by installing a terminal that _simulates_ a *nix command line we're really creating a parallel universe somewhat ignorant of our actual system.
+
+At the same location as above, 
+
 #### *nixes
 
 This section assumes an Ubuntu or Debian host system.
