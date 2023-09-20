@@ -7,3 +7,24 @@
 To run the test, click the ![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/b4b04cc3-c152-4281-b6b1-c05a5ca4f201) button at the top of the `Debug` window.
 
 This will run the program through `CMake`, a build system tool you installed during your system configuration _and_ should send the open program to the `picoprobe`, and _then_ the host Raspberry Pi Pico W device.
+
+### Viewing program output
+
+To view program output, we rely on the `Serial Monitor` extension to do two-way communication to a running debug session.
+
+![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/c9cd5b08-02c2-4de0-8b4f-612dbd9de734)
+
+* Locate and select the `Serial Monitor` on the same bar which houses your `Terminal` session
+
+#### `Mac OS` and `Windows`
+
+* Choose the `USB Serial Device` entry; it will likely list a different `COM` port number
+
+#### `*nixes`
+
+* Choose the entry from your `tty` options which begins with `ACM0`
+
+#### Testing serial monitor
+
+It's possible to test your `Serial Monitor` connection using _either_ the `Hello, Blinky` or `Hello World` assignments.
+
