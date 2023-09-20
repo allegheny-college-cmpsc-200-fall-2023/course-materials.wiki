@@ -18,4 +18,6 @@ The resulting `VSCode` sessions should contain _only the files for that exercise
 
 ## The .vscode folder
 
-Each exercise contains build files which help construct the specific program(s) contained for the given activity. These are contained in the folder's `.vscode` subfolder.
+Each exercise contains build files which help construct the specific program(s) contained for the given activity. These are contained in the folder's `.vscode` subfolder. During system configuration this semester, we may have set various properties to values specific to your system. As such, there's one rule here:
+
+* when you start an exercise, _overwrite_ the `.vscode` folder with the `.vscode` folder from _your last working assignment build_
