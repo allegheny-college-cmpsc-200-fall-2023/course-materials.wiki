@@ -24,7 +24,6 @@ To view program output, we rely on the `Serial Monitor` extension to do two-way 
 
 * Click `Start Monitoring` to begin listening to the test setup's output
 
-#### Testing serial monitor
-
+#### Testing your serial connection
 It's possible to test your `Serial Monitor` connection using _either_ the `Hello, Blinky` or `Hello World` assignments.
 
