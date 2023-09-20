@@ -15,14 +15,14 @@ To view program output, we rely on the `Serial Monitor` extension to do two-way 
 ![image](https://github.com/allegheny-college-cmpsc-200-fall-2023/course-materials/assets/1552764/c9cd5b08-02c2-4de0-8b4f-612dbd9de734)
 
 * Locate and select the `Serial Monitor` on the same bar which houses your `Terminal` session
+* See the table below for correct `Port` selection
 
-#### `Mac OS` and `Windows`
+|Operating system | Port name |
+|:----------------|:----------|
+| `Mac OS` and `Windows` | `USB Serial Device` entry (will likely list a different `COM` port number) |
+|`*nixes` | `tty` entry labeled with `ACM0` |
 
-* Choose the `USB Serial Device` entry; it will likely list a different `COM` port number
-
-#### `*nixes`
-
-* Choose the entry from your `tty` options which begins with `ACM0`
+* Click `Start Monitoring` to begin listening to the test setup's output
 
 #### Testing serial monitor
 
