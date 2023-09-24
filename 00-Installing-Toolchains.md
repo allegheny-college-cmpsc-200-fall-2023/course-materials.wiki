@@ -19,9 +19,11 @@ We first need the Pico SDK (software development kit), package which gives us Pi
 git clone -b master --recurse-submodules https://github.com/raspberrypi/pico-sdk.git
 ```
 
-* edit your terminal profile file (see table below) to include the following line (replacing `PATH_TO_VSARM` with the path to where you made the `VSARM` folder):
+* run the following command in your terminal, replacing the relevant parts with your paths:
+
 ```bash
-export PICO_SDK_PATH="PATH_TO_VSARM/VSARM/pico-sdk"
+echo 'export PICO_SDK_PATH="PATH_TO_YOUR_PICO_SDK"' >> YOUR_PROFILE_FILE
+source YOUR_PROFILE_FILEexport PICO_SDK_PATH="PATH_TO_VSARM/VSARM/pico-sdk"
 ```
 |Operating system |Likely profile file |
 |:----------------|:-------------------|
@@ -88,9 +90,10 @@ To test your installation, from the `openocd` folder, run:
 src/openocd
 ```
 
-Finally, create an environment variable pointing to your `OpenOCD` path by editing the profile file you used above to contain the line:
+Finally, create an environment variable pointing to your `OpenOCD` path:
 ```bash
-export OPENOCD_PATH=YOUR_PATH_TO_OPEN_OCD
+echo 'export OPENOCD_PATH="PATH_TO_YOUR_OPENOCD"' >> YOUR_PROFILE_FILE
+source YOUR_PROFILE_FILE
 ```
 
 #### Windows
@@ -161,8 +164,12 @@ To test your installation, from the `openocd` folder, run:
 ```bash
 src/openocd.exe
 ```
-Finally, create an environment variable pointing to your `OpenOCD` path by editing the profile file you used above to contain the line:
-export OPENOCD_PATH=YOUR_PATH_TO_OPEN_OCD
+
+Finally, create an environment variable pointing to your `OpenOCD` path:
+```bash
+echo 'export OPENOCD_PATH="PATH_TO_YOUR_OPENOCD"' >> YOUR_PROFILE_FILE
+source YOUR_PROFILE_FILE
+```
 
 ##### Edit your system's `PATH` variable
 
@@ -233,9 +240,10 @@ make -j4
 sudo make install
 ```
 
-Finally, create an environment variable pointing to your `OpenOCD` path by editing the profile file you used above to contain the line:
+Finally, create an environment variable pointing to your `OpenOCD` path:
 ```bash
-export OPENOCD_PATH=YOUR_PATH_TO_OPEN_OCD
+echo 'export OPENOCD_PATH="PATH_TO_YOUR_OPENOCD"' >> YOUR_PROFILE_FILE
+source YOUR_PROFILE_FILE
 ```
 
 ### Additional common configuration
