@@ -263,7 +263,18 @@ To use the tooling we're setting up, we need to modify `VSCode` configuration.
 
 ##### `Settings.json`
 
-Replace the paths below with the appropriate paths to your various toolchain installs. Some of this configuration is OS-specific. They may be placed at the bottom of the file.
+* in `VSCode`, open the user settings file by typing:
+
+|Operating System |Key combination |
+|:----------------|:---------------|
+|Windows, Unix    | `CTRL` + `SHIFT` + `P` |
+|Mac              | `⌘` + `SHIFT` + `P`   |
+
+* _without removing_ the `>` character, search for `settings.json`
+* choose the `User` settings file
+
+Replace the paths below with the appropriate paths to your various toolchain installs. This configuration is OS-specific and these values should be placed at the bottom of the file.
+
 ```json
     "cmake.additionalCompilerSearchDirs": [
         ""
