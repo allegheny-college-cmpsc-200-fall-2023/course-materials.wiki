@@ -305,7 +305,7 @@ To use this script:
 
 * make a `gdb` folder in your `VSARM` folder
 * copy and paste the script into a new file called `build.sh`
-* run the file from your terminal by typing `build build.sh`
+* run the file from your terminal by typing `sh build.sh`
 * follow the instructions in the comments at the top of the `build.sh` script file
 
 Anywhere that you need to supply a value for `gdb`, use the path to the `gdb` folder inside the 
