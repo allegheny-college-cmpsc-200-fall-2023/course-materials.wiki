@@ -23,7 +23,7 @@ git clone -b master --recurse-submodules https://github.com/raspberrypi/pico-sdk
 
 ```bash
 echo 'export PICO_SDK_PATH="PATH_TO_YOUR_PICO_SDK"' >> YOUR_PROFILE_FILE
-source YOUR_PROFILE_FILEexport PICO_SDK_PATH="PATH_TO_VSARM/VSARM/pico-sdk"
+source YOUR_PROFILE_FILE"
 ```
 |Operating system |Likely profile file |
 |:----------------|:-------------------|
